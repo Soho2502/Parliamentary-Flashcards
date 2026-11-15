@@ -2397,7 +2397,7 @@
     "department": null,
     "gender": "M",
     "isShadowMinister": true,
-    "shadowMinisterialTitle": "Liberal Democrat Shadow Leader of the House of Commons"
+    "shadowMinisterialTitle": "Liberal Democrat Spokesperson (Chief Secretary to the Treasury)"
   },
   {
     "id": 5187,
@@ -2501,8 +2501,8 @@
     "ministerialTitle": null,
     "department": null,
     "gender": "M",
-    "isShadowMinister": false,
-    "shadowMinisterialTitle": null
+    "isShadowMinister": true,
+    "shadowMinisterialTitle": "Liberal Democrat Shadow Leader of the House of Commons"
   },
   {
     "id": 4008,
@@ -4947,7 +4947,7 @@
     "department": null,
     "gender": "M",
     "isShadowMinister": true,
-    "shadowMinisterialTitle": "Liberal Democrat Spokesperson (Northern Ireland)"
+    "shadowMinisterialTitle": "Liberal Democrat Spokesperson (Immigration and Asylum)"
   },
   {
     "id": 4858,
@@ -7736,8 +7736,8 @@
     "ministerialTitle": null,
     "department": null,
     "gender": "M",
-    "isShadowMinister": false,
-    "shadowMinisterialTitle": null
+    "isShadowMinister": true,
+    "shadowMinisterialTitle": "Liberal Democrat Spokesperson (Veterans and Service Personnel)"
   },
   {
     "id": 1447,
