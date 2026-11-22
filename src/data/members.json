@@ -8052,7 +8052,7 @@
     "department": null,
     "gender": "M",
     "isShadowMinister": true,
-    "shadowMinisterialTitle": "Shadow Minister (Levelling Up, Housing and Communities)"
+    "shadowMinisterialTitle": "Opposition Senior Whip (Commons)"
   },
   {
     "id": 5327,
@@ -11666,8 +11666,8 @@
     "ministerialTitle": null,
     "department": null,
     "gender": "M",
-    "isShadowMinister": false,
-    "shadowMinisterialTitle": null
+    "isShadowMinister": true,
+    "shadowMinisterialTitle": "Shadow Minister (Cabinet Office) (AI and Cyber)"
   },
   {
     "id": 4696,
@@ -16871,8 +16871,8 @@
     "ministerialTitle": null,
     "department": null,
     "gender": "M",
-    "isShadowMinister": false,
-    "shadowMinisterialTitle": null
+    "isShadowMinister": true,
+    "shadowMinisterialTitle": "Shadow Minister (Digital, Culture, Media and Sport)"
   },
   {
     "id": 5018,
@@ -19797,7 +19797,7 @@
     "department": null,
     "gender": "M",
     "isShadowMinister": true,
-    "shadowMinisterialTitle": "Shadow Minister (Business, Innovation, Science and Trade)"
+    "shadowMinisterialTitle": "Shadow Minister (Trade)"
   },
   {
     "id": 5406,
@@ -21746,8 +21746,8 @@
     "ministerialTitle": null,
     "department": null,
     "gender": "M",
-    "isShadowMinister": false,
-    "shadowMinisterialTitle": null
+    "isShadowMinister": true,
+    "shadowMinisterialTitle": "Shadow Attorney General"
   },
   {
     "id": 4217,
