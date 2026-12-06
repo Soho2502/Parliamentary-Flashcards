@@ -10500,21 +10500,6 @@
     "shadowMinisterialTitle": null
   },
   {
-    "id": 4941,
-    "name": "Lord Bellamy",
-    "fullTitle": "The Lord Bellamy KC",
-    "party": "Conservative",
-    "house": "Lords",
-    "constituency": "Life peer",
-    "photoUrl": "https://members-api.parliament.uk/api/Members/4941/Thumbnail",
-    "isMinister": false,
-    "ministerialTitle": null,
-    "department": null,
-    "gender": "M",
-    "isShadowMinister": false,
-    "shadowMinisterialTitle": null
-  },
-  {
     "id": 1441,
     "name": "Lord Bellingham",
     "fullTitle": "The Lord Bellingham",
@@ -15722,7 +15707,7 @@
   {
     "id": 3708,
     "name": "Lord Kerr of Kinlochard",
-    "fullTitle": "The Lord Kerr of Kinlochard GCMG",
+    "fullTitle": "The Lord Kerr of Kinlochard KT GCMG",
     "party": "Crossbench",
     "house": "Lords",
     "constituency": "Life peer",
